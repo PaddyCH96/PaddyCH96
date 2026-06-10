@@ -6,6 +6,9 @@ I'm a Data Analytics professional based in Hyderabad, India, with experience acr
 
 After completing my Master's in Data Analytics from RMIT University, Australia, I've been focused on building practical data and AI solutions that help organizations make better decisions.
 
+## What Motivates Me
+
+India is entering a data-rich era. I'm interested in building systems that turn large-scale data into practical solutions across healthcare, agriculture, logistics, and business operations.
 ---
 
 ## 🎓 Education
