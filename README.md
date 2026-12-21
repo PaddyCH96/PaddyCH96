@@ -1,139 +1,27 @@
-# Hi, I'm Prudhvi Kadamuthuri 👋
+# Hi, I'm Prudhvi Kadamuthuri
 
-### Data Analyst | Business Intelligence | AI Builder
+**Data analytics, business intelligence and applied AI** · Hyderabad, India
 
-I'm a Data Analytics professional based in Hyderabad, India, with experience across operations, customer experience, workforce analytics, and business problem solving.
+I build practical analytics systems: reliable data pipelines, transparent metrics, forecasting models and dashboards that help people make better decisions. My background combines a Master's in Analytics from RMIT University with professional experience in operations, workforce analytics and customer experience.
 
-After completing my Master's in Data Analytics from RMIT University, Australia, I've been focused on building practical data and AI solutions that help organizations make better decisions.
+[Portfolio](https://prudhvi.paddyramakrishna.workers.dev/) · [LinkedIn](https://www.linkedin.com/in/prudhvikadamuthuri/)
 
-## What Motivates Me
+## Selected projects
 
-India is entering a data-rich era. I'm interested in building systems that turn large-scale data into practical solutions across healthcare, agriculture, logistics, and business operations.
----
+| Project | What it demonstrates |
+| --- | --- |
+| [E-Commerce AI Analytics](https://github.com/PaddyCH96/ecommerce-ai-analytics) | 100,000 real Olist orders, a semantic KPI layer, DuckDB, model benchmarks and explainable analytics. |
+| [India AQI Forecasting](https://github.com/PaddyCH96/india-aqi-forecasting) | 700K+ historical readings, 26 Indian cities, XGBoost versus persistence, reproducible evaluation and a dashboard. |
+| [Telco Customer Churn](https://github.com/PaddyCH96/customer-churn-analysis-telco) | 7,043 customers, historical revenue exposure, holdout validation and customer risk analysis. |
+| [ESG Lens](https://github.com/PaddyCH96/esg-lens) | A research prototype for evidence-backed ESG signals, NLP, transparent score methodology and reproducible testing. |
+| [Analytics Evals](https://github.com/PaddyCH96/analytics-evals) | Six reusable agent skills for evaluating text-to-SQL, result correctness, behavioural reliability and context. |
+| [UAE Job Intelligence](https://github.com/PaddyCH96/uae-job-intelligence) | Job-market data ingestion, deduplication, star-schema PostgreSQL, FastAPI and Streamlit. |
 
-## 🎓 Education
+## Tools I use
 
-- Master of Data Analytics — RMIT University, Australia
-- Bachelor of Engineering (Electronics & Communication)
+- **Analytics & BI:** SQL, Python, Power BI, Excel, Pandas, DuckDB, PostgreSQL
+- **Machine learning:** scikit-learn, XGBoost, PyTorch, time-series forecasting
+- **Engineering:** FastAPI, Streamlit, Docker, Git, automated tests
+- **Applied AI:** LLM integration, retrieval-augmented generation, agent evaluation
 
----
-
-## 💼 Professional Background
-
-My career spans:
-
-- Operations Analytics
-- Workforce Planning
-- Customer Experience
-- Technical Coaching
-- Dispute Resolution
-- Sales & Business Operations
-
-These experiences taught me how businesses actually use data to improve performance, reduce costs, and create better customer outcomes.
-
----
-
-## 🚀 What I'm Building
-
-I enjoy building projects at the intersection of:
-
-- Data Analytics
-- Business Intelligence
-- Machine Learning
-- Forecasting
-- Agentic AI
-- Analytics Automation
-
-Recent work includes:
-
-- Air Quality Forecasting Systems
-- Customer Churn Analytics
-- Recommendation Engines
-- AI-Powered Analytics Copilots
-- Retrieval-Augmented Generation (RAG) Systems
-- Autonomous Analyst Agents
-
----
-
-## 🛠️ Tech Stack
-
-### Analytics
-
-Python • SQL • Power BI • Excel • Pandas • NumPy
-
-### Machine Learning
-
-Scikit-Learn • XGBoost • Prophet
-
-### Databases
-
-DuckDB • PostgreSQL • SQLite
-
-### AI & LLMs
-
-OpenAI • Ollama • LangGraph • RAG • Agentic Workflows
-
-### Development
-
-Git • GitHub • Docker • Streamlit • VS Code
-
----
-
-## 📂 Featured Projects
-
-### AI-Powered E-Commerce Analytics Copilot
-Business analytics assistant that enables natural language interaction with sales and customer data.
-
-### Air Quality Forecasting
-Forecasting air quality trends using time-series modeling and environmental datasets.
-
-### Customer Churn Analytics
-Predictive analytics solution for identifying customer retention risks.
-
-### Analyst Agent
-Agentic AI workflow designed to automate business analysis and reporting tasks.
-
----
-
-## 🌱 Currently Learning
-
-- Microsoft Fabric
-- Advanced Power BI
-- Data Engineering Fundamentals
-- Multi-Agent AI Systems
-- Production AI Applications
-
----
-
-## 🎯 Interests
-
-- Artificial Intelligence
-- Data Products
-- Sustainable Technology
-- Healthcare Analytics
-- Agriculture Technology
-- Logistics Optimization
-- Startup Ecosystems
-
----
-
-## 📫 Connect With Me
-
-LinkedIn: [https://www.linkedin.com/in/prudhvikadamuthuri/]
-
-Email: prudhvikadamuthuri@gmail.com
-
-<!--
-**PaddyCH96/PaddyCH96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I focus on reproducible results, explicit assumptions and honest benchmarks. My portfolio projects use public or synthetic data and are independent of my employers.
